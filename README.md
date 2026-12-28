@@ -45,6 +45,7 @@ CSV export: [`data/providers.csv`](data/providers.csv)
 | **vBoxx** | Netherlands | — | `€155` *(512 GB · `~$170`)* | `€180` *(512 GB · `~$198`)* | Monthly | Optional JetKVM | 10 GbE uplink. Check short-term setup & commitment. |
 | **MacDuty** | Romania / EU | — | `€114` *(`~$125`)* | `~$153` *(256 GB ex VAT)* | `~€10/day` (16 GB) / `$17.59/day` (24 GB) | SSH / remote desktop | CI runner setup assistance. |
 | **JUUZ** | Netherlands | From `€109` | `€149` *(`~$164`)* | `€199` *(512 GB · `~$219`)* | Monthly | SSH / VNC / RDP | `32 GB / 256 GB €209`. |
+| **Roomier** | Canada · Calgary | — | `$139` | — | `$15/day · $59/week` | Browser desktop / SSH | Whole Mac mini, 245 GB disk (130 GB free). No `sudo`; administrator rights on request with 12 GB of memory, same price. Leave any day and pay for the days used. |
 | **Flow Swiss** | Switzerland | — | — | — | `CHF 0.27–1.34/h` *(M1–M4 Max tiers)* | Web KVM / MetalControl API | 24 h minimum. `20 TB/mo` outbound transfer included per org. |
 
 ---
